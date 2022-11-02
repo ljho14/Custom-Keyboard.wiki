@@ -1,5 +1,1 @@
-
-***
-Welcome to the Custom-Keyboard wiki!
-
-***
+**[Introduction](https://github.com/ljho14/Custom-Keyboard/wiki/Introduction)**
