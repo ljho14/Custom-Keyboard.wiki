@@ -1,2 +1,2 @@
 
-* [LCD Display](https://github.com/ljho14/Custom-Keyboard/wiki/LCD-Display)
+* [LCD Display](https://github.com/ljho14/Custom-Keyboard/wiki/LCD-Display)  
