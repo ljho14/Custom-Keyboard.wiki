@@ -1,3 +1,5 @@
+**[Home](https://github.com/ljho14/Custom-Keyboard/wiki/Home)**
+
 **[Introduction](https://github.com/ljho14/Custom-Keyboard/wiki/Introduction)**  
 
 **[Requirements](https://github.com/ljho14/Custom-Keyboard/wiki/Requirements)**
