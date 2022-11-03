@@ -6,5 +6,6 @@
 * [LCD Display](https://github.com/ljho14/Custom-Keyboard/wiki/LCD-Display)
 * [Case & Plate](https://github.com/ljho14/Custom-Keyboard/wiki/Case-&-Plate)
 * [LCD Microcontroller](https://github.com/ljho14/Custom-Keyboard/wiki/LCD-Microcontroller)
+* [PCB](https://github.com/ljho14/Custom-Keyboard/wiki/PCB)
 
 **[Parts List](https://github.com/ljho14/Custom-Keyboard/wiki/Parts-List)**
