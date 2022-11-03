@@ -9,6 +9,8 @@ The MK02 will be a somewhat 60% keyboard similarly to the MK01 but the actual la
 The MK02 will support WS2812B LEDs so there must be space and connections made for them.  
 * USB-C Header:  
 I will be using a USB-C connection to program and power the main MCU, but this requires some wiring to connect the MCU to the USB-C port.
+* Input for Rechargeable Battery:
+Both MCUs will need reserve battery power.
 
 **Pre-Requisites**  
 * LCD Display: Will determine how the switch layout will look. 
