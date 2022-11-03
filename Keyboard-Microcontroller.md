@@ -1,0 +1,1 @@
+For the MCU that will manage the switches and LEDs, I will be using the Adafruit Feather 32u4 Bluefruit LE since it is the only MCU supported in the qmk firmware that has Bluetooth capabilities. 
