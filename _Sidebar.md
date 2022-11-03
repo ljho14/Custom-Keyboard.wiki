@@ -7,5 +7,6 @@
 * [Case & Plate](https://github.com/ljho14/Custom-Keyboard/wiki/Case-&-Plate)
 * [LCD Microcontroller](https://github.com/ljho14/Custom-Keyboard/wiki/LCD-Microcontroller)
 * [PCB](https://github.com/ljho14/Custom-Keyboard/wiki/PCB)
+* [Switches & Stabilizers](https://github.com/ljho14/Custom-Keyboard/wiki/Switches-&-Stabilizers)
 
 **[Parts List](https://github.com/ljho14/Custom-Keyboard/wiki/Parts-List)**
